@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -7,7 +8,6 @@ pipeline {
     }
 
     stages {
-
         stage('Checkout') {
             steps {
                 git branch: 'main',
@@ -53,7 +53,6 @@ pipeline {
         success {
             echo 'Docker image successfully pushed to Docker Hub!'
         }
-
         failure {
             echo 'Pipeline execution failed!'
         }
